@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --bg-main: #171311;
+  --bg-soft: #211916;
+  --surface: #281f1b;
+  --surface-strong: #342822;
+  --line: #5a4538;
+  --text-main: #f3e7d3;
+  --text-soft: #ceb698;
+  --brand: #d27a1f;
+  --brand-strong: #a85414;
+  --ok: #57b56d;
+  --danger: #e27958;
+}
+
+@theme inline {
+  --font-sans: var(--font-sora);
+}
+
+body {
+  background:
+    linear-gradient(160deg, rgba(212, 113, 29, 0.08) 0%, transparent 35%),
+    repeating-linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.012) 0,
+      rgba(255, 255, 255, 0.012) 8px,
+      transparent 8px,
+      transparent 16px
+    ),
+    var(--bg-main);
+  color: var(--text-main);
+  font-family: var(--font-sora), sans-serif;
+}
+
+.title-font {
+  font-family: var(--font-bebas), sans-serif;
+  letter-spacing: 0.05em;
+}
